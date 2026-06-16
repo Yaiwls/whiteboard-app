@@ -1,0 +1,53 @@
+# ─── Dependencies ───
+node_modules/
+vendor/
+
+# ─── Build output ───
+dist/
+build/
+*.exe
+!numira.exe
+
+# ─── Environment & secrets ───
+.env
+.env.local
+.env.production
+*.pem
+*.key
+*.crt
+
+# ─── IDE ───
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ───
+*.log
+npm-debug.log*
+
+# ─── Go ───
+*.test
+*.out
+coverage.txt
+
+# ─── Frontend ───
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ─── Docker volumes ───
+pgdata/
+redisdata/
+miniodata/
+
+# ─── SSL ───
+nginx/ssl/*.pem
+nginx/ssl/*.key
+nginx/ssl/*.crt

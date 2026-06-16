@@ -1,0 +1,16 @@
+{
+  "name": "y-websocket-server",
+  "version": "1.0.0",
+  "description": "Yjs WebSocket server for CRDT synchronization",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "y-websocket": "^1.5.1",
+    "yjs": "^13.6.10",
+    "lib0": "^0.2.88",
+    "ws": "^8.16.0",
+    "pg": "^8.11.3"
+  }
+}
